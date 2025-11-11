@@ -1,0 +1,13 @@
+streamlit>=1.37.0
+geopandas>=0.14.0
+shapely>=2.0.0
+fiona>=1.9.0
+pyproj>=3.6.0
+folium>=0.15.0
+streamlit-folium>=0.20.0
+numpy>=1.24.0
+pandas>=2.0.0
+# Optional LLM integrations
+openai>=1.0.0
+transformers>=4.41.0
+python-pptx>=0.6.21
